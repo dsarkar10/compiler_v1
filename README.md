@@ -28,15 +28,15 @@ Every compiler you've ever used — GCC, Clang, LLVM, Rustc, Go, Java, Python �
        │  (you write        ↑ ARM64 assembly
        │   this)            ↑ (machine words
        │                    ↑  in text form)
-  ┌────┴──────────────────────────┐
-  │   THE COMPILER (this project) │
-  │   ┌──────┐  ┌──────┐  ┌─────┐ │
-  │   │LEXER │→ │PARSER│→ │CODE │ │
-  │   │.h/.cpp│  │.h/.cpp│  │GEN  │ 
-  │   └──────┘  └──────┘  │.h/  │ │
-  │                       │.cpp │ │
-  │                       └─────┘ │
-  └───────────────────────────────┘
+  ┌────┴───────────────────────────┐
+  │   THE COMPILER (this project)  │
+  │  ┌───────┐  ┌───────┐  ┌─────┐ │
+  │  │LEXER  │→ │PARSER │→ │CODE │ │
+  │  │.h/.cpp│  │.h/.cpp│  │GEN  │ │
+  │  └───────┘  └───────┘  │.h/  │ │
+  │                        │.cpp │ │
+  │                        └─────┘ │
+  └────────────────────────────────┘
 ```
 
 **Step-by-step, what happens when you run `./calc myprog.calc`:**
