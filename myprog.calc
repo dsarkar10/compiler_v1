@@ -1,0 +1,7 @@
+x = 5
+y = x * 3
+z = 1000
+print y
+print z 
+print y + z
+

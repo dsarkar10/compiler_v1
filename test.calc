@@ -1,0 +1,23 @@
+// Simple arithmetic
+x = 42
+print x
+
+// With operators
+y = x + 8
+print y
+
+// Precedence: * before +
+z = 5 + 3 * 2
+print z
+
+// Parentheses override precedence
+w = (5 + 3) * 2
+print w
+
+// Division
+a = 100 / 3
+print a
+
+// Unary minus
+b = -10 + 5
+print b
